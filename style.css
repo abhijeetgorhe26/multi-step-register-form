@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background-color: rgb(23, 23, 56);
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login {
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    height: 400px;
+    padding: 30px;
+    border-radius: 15px;
+    background-color: rgb(44, 44, 61);
+    color: white;
+    width: 90%;
+    max-width: 500px;
+    /* Prevents overflow on mobile */
+    min-height: 400px;
+    height: auto;
+    /* Let content breathe */
+
+}
+
+h2 {
+    margin-bottom: 30px;
+}
+
+label {
+    margin-bottom: 10px;
+}
+
+input {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: rgb(44, 44, 61);
+    border: 0.1px solid white;
+    border-radius: 10px;
+    font-size: 18px;
+    color: white;
+}
+
+.btn {
+    height: 3em;
+    width: 10em;
+    margin-top: 10px;
+    border: none;
+    border-radius: 20px;
+    background-color: blueviolet;
+    color: white;
+    font-size: 15px;
+}
+
+.btn:hover {
+    background-color: rgb(111, 19, 196);
+}
+
+
+.step-text {
+    color: #a1a1aa;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.topic-option {
+    cursor: pointer;
+    transition: 0.3s;
+    list-style: none;
+    border: 1px solid white;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+
+.topic-option.selected {
+    background-color: blueviolet;
+    border-color: blueviolet;
+}
+
+
+
+.summary-content p {
+    margin-bottom: 10px;
+}
+
+
+
+.int {
+    display: block;
+}
+
+
+#field:hover {
+    background-color: blueviolet;
+}
+
+
+.author-info {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 16px;
+    color: rgb(55, 65, 81);
+}
+
+.author-info a {
+    text-decoration: none;
+}
